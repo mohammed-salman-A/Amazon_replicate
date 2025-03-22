@@ -1,0 +1,359 @@
+*{
+    margin: 0;
+    font-family: "Inria Sans", sans-serif;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 60px;
+    width: 100%;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* position: fixed; */
+   
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 60px;
+    width: 100%;
+    align-self: left;
+
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.media{
+    display: flex;
+    width:400px;
+    justify-content:space-around;
+}
+    /* navbar box2 */
+.add-fir{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+.add-sec{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/* nav-box 3 */
+
+.nav-search{
+    display: flex;
+    /* background-color: violet; */
+    height: 40px;
+    width: 620px;
+    border-radius: 4px;
+}
+.nav-search:hover{
+    border: 2px solid rgb(226, 226, 2);
+    border-radius: 6px;
+    box-sizing: content-box;
+    
+}
+.search-selet{
+    background-color: #f3f3f3;
+    width: 50px;
+    height: 40px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.srh-icon{
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    background-color:#febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: #0f1111;
+} 
+
+/* nav-box 4 */
+
+span{
+    font-size: 0.7rem;
+
+}
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* nav-box5 */
+
+.cart-icon i{
+    font-size: 1.7rem;
+}
+.cart-icon{
+    font-size: 1rem;
+}
+
+.panel{
+    background-color:#31384a;
+    color: white;
+    height: 39px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* position: fixed */
+
+}
+ .hero{
+    
+    background-size: cover;
+    height: 600px;
+    width: 100%;
+    background-image: url("hero2.jpg");
+    mask-image: linear-gradient(to bottom, #000 50%,transparent 100%);
+    
+} 
+body{
+    background-color: #eee;
+}
+
+/* shopping section  */
+
+.shop-sec{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;    
+    bottom: -30px;
+    flex-wrap: wrap;
+   
+    
+}
+.box{
+    width: 350px;
+    height: 380px;
+    background-color: #ffffff;
+    margin: 10px 0px;
+    
+}
+.box img{
+    width: 150px;
+    cursor: pointer;
+
+}
+.img-box{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.box h3{
+    font-size: 22px;
+    margin-top: 10  px;
+    padding: 12px;
+}
+.img-box p{
+    font-size: 12px;
+    width: 100%;
+    padding-bottom: 15px;
+    cursor: pointer;
+}
+.box a{
+    font-size: 15px;
+    padding: 15px;
+    text-decoration: none;
+    color: rgb(61, 61, 218);
+    cursor: pointer;
+}
+.scnd-shopping{
+    width: calc(100% - 50px);
+    height: 300px;
+    background-color: #fff;
+    margin: 10px 0px;
+    padding: 10px;
+}
+#scnd-h3{
+    margin-top: 14px;
+    font-size: 21px;
+   padding: 5px; 
+}
+.scnd-shopping img{
+    width: 200px;
+    height: 210px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+/* footer section */
+
+.sign-in{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.sign-in button{
+    padding: 5px 100px;
+    font-size: 14px;
+    background-color: rgb(248, 231, 4);
+    outline: none;
+    border: 2px solid rgb(212, 199, 10);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sign-in-box{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-top: 0.5px solid rgba(212, 198, 1, 0.228);
+    border-bottom: 0.5px solid rgba(212, 198, 1, 0.354);
+    padding: 10px;
+}
+
+.sign-in p{
+    font-size: 14px;
+    padding: 5px;
+}
+.sign-in span{
+    font-size: 13px;
+    padding: 5px;
+}
+.footer-desc{
+    width: 100%;
+    height: 500px;
+    background-color: #2a3143;
+}
+.back{
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    background-color: #35415f;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+    
+}
+.back span{
+    font-size: 12px;
+    padding: 10px;
+    width: 100%;
+    
+}
+.back a{
+    text-decoration: none;
+    color: #fff;
+
+}
+.footer-content{
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  color: #fff;
+  padding: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.165);
+
+}
+.footer-content p{
+    margin: 12px;
+    font-size: 14px;
+    color: #eee;
+    cursor: pointer;
+}
+.footer-content h4{
+    padding: 8px;
+}
+.amazon-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+}
+
+.amazon-info img{
+    width: 120px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+@media screen and (max-width:625px) {
+    .navbar{
+        width: 100%;
+        height: 100px;
+        justify-content: space-between;
+    align-items: start;
+        
+    }
+    .logo{
+        width: 100px;
+    }
+    .media{
+        justify-content:right;
+        margin-right: 20px;
+    }
+    .nav-cart{
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+    .nav-cart p{
+        display: none;
+    }
+    
+    
+    .nav-add,.nav-return{
+        display: none;
+        margin-top: 10px;
+    }
+    .nav-search{
+        position: absolute;
+        width: 95%;
+        margin: 5px;
+        top: 50px;
+        justify-content: center;
+    }
+    .panel{
+        display: none;
+    }
+    .hero{
+        /* display: none; */
+        width: 100%;
+        height: 200px;
+    }
+    .box{
+        width: 360px;
+        height: 380px;
+        background-color: #ffffff;
+        margin: 5px 0px;
+        padding: 15px;
+        
+    }
+
+        
+
+}
