@@ -19,7 +19,7 @@
     width: 100px;
 }
 .logo{
-    background-image: url("amazon_logo.png");
+    background-image: url("./img/amazon_logo.png");
     background-size: cover;
     height: 60px;
     width: 100%;
@@ -111,6 +111,10 @@ span{
     font-size: 0.85rem;
     font-weight: 700;
 }
+.nav-return a{
+    text-decoration: none;
+    color: white;
+}
 
 /* nav-box5 */
 
@@ -120,7 +124,10 @@ span{
 .cart-icon{
     font-size: 1rem;
 }
-
+.nav-cart a{
+    text-decoration: none;
+    color: white;
+}
 .panel{
     background-color:#31384a;
     color: white;
@@ -136,7 +143,7 @@ span{
     background-size: cover;
     height: 600px;
     width: 100%;
-    background-image: url("hero2.jpg");
+    background-image: url("./img/hero2.jpg");
     mask-image: linear-gradient(to bottom, #000 50%,transparent 100%);
     
 } 
@@ -187,6 +194,18 @@ body{
 .box a{
     font-size: 15px;
     padding: 15px;
+    text-decoration: none;
+    color: rgb(61, 61, 218);
+    cursor: pointer;
+}
+.box button{
+   
+}
+.panel a{
+    text-decoration: none;
+    color: white;
+}
+.link{
     text-decoration: none;
     color: rgb(61, 61, 218);
     cursor: pointer;

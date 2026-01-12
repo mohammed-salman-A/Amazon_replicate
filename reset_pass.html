@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reset Password</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 320px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #232f3e;
+      margin-bottom: 20px;
+    }
+
+    input[type="password"] {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    button {
+      width: 95%;
+      background-color: #ff9900;
+      color: white;
+      border: none;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #e68a00;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #0073bb;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Reset Password</h2>
+    <form id="resetForm">
+      <input type="password" id="newPassword" placeholder="Enter new password" required>
+      <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+      <button type="submit">Reset Password</button>
+    </form>
+    <a href="login.html" class="back-link">Back to Login</a>
+  </div>
+
+  <script>
+    document.getElementById("resetForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const newPass = document.getElementById("newPassword").value.trim();
+      const confirmPass = document.getElementById("confirmPassword").value.trim();
+
+      if (newPass === "" || confirmPass === "") {
+        alert("Please fill in both fields.");
+        return;
+      }
+
+      if (newPass !== confirmPass) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      // Simulate successful reset
+      alert("Password has been reset successfully!");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

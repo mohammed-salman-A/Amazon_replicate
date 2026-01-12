@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Returns & Orders</title>
+  <link rel="stylesheet" href="../style.css" />
+  <script defer src="../script.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    .order-container {
+      width: 80%;
+      margin: 2rem auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .order-container h2 {
+      margin-bottom: 20px;
+      color: #232f3e;
+    }
+
+    .order-item {
+      border-bottom: 1px solid #ddd;
+      padding: 15px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .order-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .order-info img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .order-details {
+      line-height: 1.4;
+    }
+
+    .order-details span {
+      display: block;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .order-actions button {
+      background-color: #ff9900;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 4px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-right: 10px;
+    }
+
+    .order-actions button:hover {
+      background-color: #e68a00;
+    }
+
+    .status {
+      font-weight: bold;
+      color: green;
+    }
+
+    .status.pending {
+      color: #f39c12;
+    }
+
+    .status.returned {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="order-container">
+    <h2>Your Orders</h2>
+
+    <!-- Example order 1 -->
+    <div class="order-item">
+      <div class="order-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnXcJ4fySTJRjQLu73HhHjNJqBCweHWt6qMQ&s" alt="Laptop">
+        <div class="order-details">
+          <strong>HP Laptop 15s</strong>
+          <span>Ordered on: 22 Sept 2025</span>
+          <span>Status: <span class="status delivered">Delivered</span></span>
+        </div>
+      </div>
+      <div class="order-actions">
+        <button onclick="alert('Return request submitted!')">Return</button>
+        <button onclick="alert('Order again!')">Buy Again</button>
+      </div>
+    </div>
+
+    <!-- Example order 2 -->
+    <div class="order-item">
+      <div class="order-info">
+        <img src="https://m.media-amazon.com/images/I/818Voe9yzCL.jpg" alt="Phone">
+        <div class="order-details">
+          <strong>Samsung Galaxy M15</strong>
+          <span>Ordered on: 5 Oct 2025</span>
+          <span>Status: <span class="status pending">Pending Delivery</span></span>
+        </div>
+      </div>
+      <div class="order-actions">
+        <button disabled>Return</button>
+        <button onclick="alert('Added to cart again!')">Buy Again</button>
+      </div>
+    </div>
+
+    <!-- Example order 3 -->
+    <div class="order-item">
+      <div class="order-info">
+        <img src="https://m.media-amazon.com/images/I/71nzWfUAt+L._UF1000,1000_QL80_.jpg" alt="Watch">
+        <div class="order-details">
+          <strong>Noise ColorFit Watch</strong>
+          <span>Ordered on: 12 Sept 2025</span>
+          <span>Status: <span class="status returned">Returned</span></span>
+        </div>
+      </div>
+      <div class="order-actions">
+        <button onclick="alert('Already returned.')">View Details</button>
+        <button onclick="alert('Added to cart again!')">Buy Again</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

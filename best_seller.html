@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best Sellers | Amazon Clone</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+  <style>
+    body{background:#e3e6e6;font-family:Arial;}
+    .navbar{display:flex;align-items:center;background:#131921;color:white;padding:10px 20px;}
+    .nav-logo img{height:40px;}
+    .nav-cart{margin-left:auto;color:white;text-decoration:none;display:flex;align-items:center;}
+    #cartCount{background:orange;border-radius:50%;padding:2px 6px;font-size:12px;color:black;margin-left:5px;}
+    .product-container{max-width:1200px;margin:auto;padding:20px;}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;}
+    .product{background:white;padding:15px;border-radius:10px;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,.1);}
+    .product img{width:100%;height:200px;object-fit:contain;}
+    .add-to-cart{background:#FFD814;border:none;padding:8px 12px;border-radius:5px;cursor:pointer;font-weight:bold;}
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="nav-logo"><a href="../index.html"><img src="../img/amazon_logo.png" alt="Amazon"></a></div>
+    <a href="./cart.html" class="nav-cart"><i class="fa-solid fa-cart-shopping"></i><span id="cartCount">0</span></a>
+  </div>
+
+  <div class="product-container">
+    <h2>Amazon Best Sellers</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/61EXU8BuGZL._UF350,350_QL80_.jpg" alt="Echo Dot 5th Gen">
+        <h3>Echo Dot (5th Gen)</h3>
+        <p>₹4,499</p>
+        <button class="add-to-cart" data-name="Echo Dot 5th Gen" data-price="4499">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEg8QEBERFRISEBAVFREQEhUVDxASFhEWFhUWFRYZHSggGBomGxUYITEhJSorLi4uFx8zODMsNygtLisBCgoKDQwNGgoPGjglHSU0Ljc4NzcsNS0tMDgyKzcrNDc0LTU3Nys3OC41KysrODUrKzItLisrKy0rNzgrKysrNf/AABEIAOAA4AMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABQIDBAYHAQj/xABAEAACAQIEAwQHBgQDCQAAAAABAgADEQQSITEFQVEGImGBBxMyYnGRoRQjQkNSkiRTscFygtEVMzRjg6LD4fD/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABcRAQADAAAAAAAAAAAAAAAAAAABEUH/2gAMAwEAAhEDEQA/AO4xEQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQESH412lw2FuKj3f+Wmr+Y5edpz7jvb6vVutH7lPdP3hHi3LytA6HxntFh8KD62oM38tNah8uXnaaNxD0gYmo38MiooOxAd30Jsb76Amyi80WrXJJJNyeZmK1Qgkq7re18jEA22NuviNYHX+zHb+jXK06+WlUNrNf7lz4E+yfj85uk+Y62ICLfWwsLKCT0AAGs6R6N+3JzJg8UxytYUqjbqTtTa/Lp02+AdUiIgIiICIiAiIgIiICIiAiIgIiICIiAiQfHe1WGwoId8zj8unYsD73JfOc74529xFe60j6qmeVM98jxff5WgdG412nw2FuKj5n/l07M9/HkvnOQdr/AExVXY0cKp1OW1Im5O1i41J8FA+M0/tjxRkphFJDVSwJ55R7XzuPrInsphAVqO2xOXxOlyCf06jTnzgZb8Xx1QnvUUPMXUkHoQSxB+Mofi2MpgvUSnUpqQGdCrBb7Zih7hN9Mwk3mAFgAB0G0stUsQwtmAIva9wd1I5qeanQwLOA4ylZTluHAuUO/keY8ZLpxTCCiQEd67KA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" alt="Fire TV Stick 4K">
+        <h3>Fire TV Stick 4K</h3>
+        <p>₹5,999</p>
+        <button class="add-to-cart" data-name="Fire TV Stick 4K" data-price="5999">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/61ju0Nt8bhL._UF1000,1000_QL80_.jpg" alt="Noise ColorFit Pulse">
+        <h3>Noise ColorFit Pulse Smartwatch</h3>
+        <p>₹2,499</p>
+        <button class="add-to-cart" data-name="Noise ColorFit Pulse" data-price="2499">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

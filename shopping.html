@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping | Amazon Clone</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+    <style>
+        body {
+            background: #e3e6e6;
+            font-family: Arial;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            background: #131921;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .nav-logo img {
+            height: 40px;
+        }
+
+        .nav-cart {
+            margin-left: auto;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        #cartCount {
+            background: orange;
+            border-radius: 50%;
+            padding: 2px 6px;
+            font-size: 12px;
+            color: black;
+            margin-left: 5px;
+        }
+
+        .product-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+        }
+
+        .add-to-cart {
+            background: #FFD814;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="nav-logo"><a href="../index.html"><img src="../img/amazon_logo.png" alt="Amazon"></a></div>
+        <a href="./cart.html" class="nav-cart"><i class="fa-solid fa-cart-shopping"></i><span
+                id="cartCount">0</span></a>
+    </div>
+
+    <div class="product-container">
+        <h2>Everyday Shopping Items</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/81d4AhyF9fL._SL1500_.jpg" alt="Philips Trimmer">
+                <h3>Philips Beard Trimmer</h3>
+                <p>₹1,299</p>
+                <button class="add-to-cart" data-name="Philips Beard Trimmer" data-price="1299">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/61tXlO7cABL._SL1500_.jpg" alt="Nivea Body Lotion">
+                <h3>Nivea Body Lotion</h3>
+                <p>₹349</p>
+                <button class="add-to-cart" data-name="Nivea Body Lotion" data-price="349">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/71t9xzO9eOL._SL1500_.jpg" alt="Colgate Toothpaste Pack">
+                <h3>Colgate Max Fresh (Pack of 2)</h3>
+                <p>₹189</p>
+                <button class="add-to-cart" data-name="Colgate Max Fresh (2 Pack)" data-price="189">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

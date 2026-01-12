@@ -29,13 +29,12 @@
                         <label class="form-check-label small" for="keepSigned">
                             Keep me signed in
                         </label>
-                        <a href="#" class="float-end small" style="color: #0066c0;">Details</a>
                     </div>
                 </div>
                 <button type="submit" class="btn btn-signin mb-3">Sign In</button>
                 
                 <div class="help-text">
-                    <a href="#" style="color: #0066c0;">Forgot your password?</a>
+                    <a href="reset_pass.html" style="color: #0066c0;">Forgot your password?</a>
                 </div>
                 
                 <hr>
@@ -77,7 +76,7 @@
             console.log('User logged in successfully');
             
             
-            window.location.href = './mainPage/index.html';
+            window.location.href = './index.html';
         } else {
             alert(`Invalid credentials. Please use the demo login details:\nEmail: ${demoEmail}\nPassword: ${demoPassword}`);
         }
